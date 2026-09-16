@@ -1,0 +1,50 @@
+{
+  "dataset": "/home/sure/avs/hf_data/master_dataset.csv",
+  "setup": "CLIP4Clip DDP 2x3080Ti micro=2 world=2 eff=32 lr=5e-05 frames=4",
+  "best_by_lang_task": {
+    "NE-V2T": {
+      "model": "CLIP4Clip-tight",
+      "config": "ne_only",
+      "epoch": 6,
+      "R@1": 0.0179,
+      "R@5": 0.0446,
+      "R@10": 0.0804,
+      "mAP": 0.0247,
+      "MRR": 0.0304,
+      "nDCG@10": 0.0173
+    },
+    "EN-V2T": {
+      "model": "CLIP4Clip-tight",
+      "config": "bilingual",
+      "epoch": 12,
+      "R@1": 0.0089,
+      "R@5": 0.0357,
+      "R@10": 0.0714,
+      "mAP": 0.02,
+      "MRR": 0.0219,
+      "nDCG@10": 0.0127
+    },
+    "NE-T2V": {
+      "model": "CLIP4Clip-tight",
+      "config": "bilingual",
+      "epoch": 5,
+      "R@1": 0.0175,
+      "R@5": 0.0619,
+      "R@10": 0.0984,
+      "mAP": 0.057,
+      "MRR": 0.0365,
+      "nDCG@10": 0.0509
+    },
+    "EN-T2V": {
+      "model": "CLIP4Clip-tight",
+      "config": "bilingual",
+      "epoch": 2,
+      "R@1": 0.0127,
+      "R@5": 0.0476,
+      "R@10": 0.0778,
+      "mAP": 0.0533,
+      "MRR": 0.0294,
+      "nDCG@10": 0.0406
+    }
+  }
+}

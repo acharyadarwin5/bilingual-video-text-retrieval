@@ -1,0 +1,16 @@
+{
+  "id": "blackpanter252/nb2a-t2v-v7",
+  "title": "NB2a T2V v7",
+  "code_file": "02a_aggregation_comparison.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "shivramsaud/final-retrival",
+    "shivramsaud/video-clip",
+    "shivramsaud/siglip2-embd"
+  ]
+}

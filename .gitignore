@@ -1,0 +1,108 @@
+# ================================
+# Video-Text Retrieval — .gitignore
+# Bilingual Nepali-English REGICON Pipeline
+# ================================
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ----- Jupyter -----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ----- Large data / binaries (DO NOT COMMIT) -----
+# Raw videos & HuggingFace caches are >70GB — never push to GitHub
+dataset/annotated/unique_videos/
+dataset/annotated/*.mp4
+unique_videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+hf_data/
+__pycache__/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.npy
+*.npz
+*.h5
+
+# Kaggle caches & heavy artifacts — track weights via Releases / HF Hub
+# NOTE: we deliberately DO NOT ignore kaggle_notebooks/**/outputs/ entirely
+# so that lightweight metrics (*.csv, *.json, *.png figures) are versioned.
+# Heavy binaries inside outputs/ are still ignored via *.pt/*.npy/*.npz/*.zip
+kaggle_notebooks/**/results*.zip
+kaggle_notebooks/**/checkpoints/
+kaggle_notebooks/**/__results___files/
+kaggle_notebooks/**/logs/
+# outputs/ directories: keep CSV/JSON/PNG metrics, ignore heavy binaries
+# (heavy binaries matched by *.pt/*.npy/*.npz/*.zip patterns below)
+outputs_siglip2/
+checkpoints/
+lightning_logs/
+wandb/
+mlruns/
+
+# Per-notebook large artifacts (keep CSVs/metrics, ignore weights)
+**/*.pt
+**/*.pth
+**/*.npy
+**/*.npz
+# Allow small demo npy if needed — uncomment to whitelist:
+# !kaggle_notebooks/**/video_keyframe_clip_emb.npy
+
+11thwmt.zip
+11thwmt/
+__huggingface_repos__.json
+
+# ----- Kaggle / HF secrets -----
+.kaggle/
+kaggle.json
+*.kaggle.json
+hf_token.txt
+.env.local
+.env.kaggle
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ----- opencode -----
+.opencode/node_modules/
+.opencode/package-lock.json
+.opencode/bun.lock
+.opencode/.opencode-cache/
+
+# ----- IDE -----
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# ----- Temp / logs -----
+*.log
+*.tmp
+*.temp
+tmp/
+temp/

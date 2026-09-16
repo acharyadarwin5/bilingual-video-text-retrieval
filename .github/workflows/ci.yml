@@ -1,0 +1,35 @@
+name: ci
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate notebooks are parseable JSON
+        run: |
+          python -c "
+          import json, glob, sys
+          bad=[]
+          for p in glob.glob('**/*.ipynb', recursive=True):
+              try:
+                  json.load(open(p, encoding='utf-8'))
+              except Exception as e:
+                  bad.append((p,str(e)))
+          if bad:
+              print('BAD notebooks:', bad); sys.exit(1)
+          print('All notebooks are valid JSON')
+          "
+      - name: Check no large binaries staged
+        run: |
+          echo "Checking for accidentally staged large files..."
+          git ls-files | xargs -I{} sh -c 'test -f "{}" && wc -c < "{}"' | awk '$1 > 100000000 {print "LARGE:", $1, $2; exit 1}'
+          echo "No large files found"

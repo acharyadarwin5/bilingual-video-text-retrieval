@@ -1,0 +1,16 @@
+{
+  "id": "blackpanter252/nb2b-v2t-v7",
+  "title": "NB2b V2T v7",
+  "code_file": "02b_finetuning_eval.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "shivramsaud/final-retrival",
+    "blackpanter252/text-video-retrieval",
+    "shivramsaud/siglip2-embd"
+  ]
+}

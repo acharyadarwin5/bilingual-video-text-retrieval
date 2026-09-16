@@ -1,0 +1,11 @@
+{
+  "n_video_files": 851,
+  "n_en_caption_rows": 4246,
+  "n_ne_caption_rows": 4247,
+  "n_en_unique_videos": 750,
+  "n_ne_unique_videos": 750,
+  "n_videos_with_en_and_ne_and_file": 750,
+  "n_bilingual_pairs": 4246,
+  "n_videos_no_caption": 101,
+  "n_videos_count_mismatch": 1
+}

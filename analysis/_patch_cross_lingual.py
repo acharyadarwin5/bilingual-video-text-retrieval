@@ -1,0 +1,107 @@
+# -*- coding: utf-8 -*-
+"""Patch cross-lingual cell in NB2."""
+import json, sys, os
+sys.stdout.reconfigure(encoding="utf-8")
+
+path = "D:/t2v_v2t/analysis/02_aggregation_finetuning_eval.ipynb"
+with open(path, "r", encoding="utf-8") as f:
+    nb = json.load(f)
+
+OUTPUT_DIR = "/kaggle/working/outputs"
+
+new_lines = [
+    '# -- cross-lingual evaluation --\n',
+    'print("=" * 60)\n',
+    'print("CROSS-LINGUAL TRANSFER ANALYSIS")\n',
+    'print("=" * 60)\n',
+    '\n',
+    'CROSS_CSV = os.path.join(OUTPUT_DIR, "cross_lingual_results.csv")\n',
+    '\n',
+    'cross_results = []\n',
+    '\n',
+    '# 1) Train EN, test NE (transfer EN->NE)\n',
+    'print("\\n[1] Train EN, Test NE (cross-lingual transfer)")\n',
+    'en_ckpt = os.path.join(OUTPUT_DIR, "checkpoints", "EN-only_best.pt")\n',
+    'if os.path.exists(en_ckpt):\n',
+    '    ckpt = torch.load(en_ckpt, map_location=DEVICE)\n',
+    '    from transformers import AutoModel\n',
+    '    model_en = AutoModel.from_pretrained("google/siglip2-so400m-patch14-384").to(DEVICE)\n',
+    '    model_en.load_state_dict(ckpt["model_state"])\n',
+    '    model_en.eval()\n',
+    '    agg_en = MeanPooling().to(DEVICE)\n',
+    '    with torch.no_grad():\n',
+    '        gallery = agg_en(frame_embs[unique_vids].to(DEVICE)).cpu()\n',
+    '        gallery = F.normalize(gallery, dim=1)\n',
+    '        r = eval_single(text_ne, gallery, gallery_to_query)\n',
+    '        r["direction"] = "EN->NE"\n',
+    '        cross_results.append(r)\n',
+    '        r1 = r.get("R@1", 0)\n',
+    '        rstr = " | ".join(f"{k}={v:.4f}" for k, v in sorted(r.items()) if k != "direction")\n',
+    '        print(f"  EN->NE: R@1={r1:.4f} | {rstr}")\n',
+    '    del model_en; torch.cuda.empty_cache()\n',
+    'else:\n',
+    '    print("  EN-only checkpoint not found -- will train from scratch")\n',
+    '    r_en_ne = train_and_eval("EN-for-NE", text_ne, gallery_to_query, config)\n',
+    '    r_en_ne["direction"] = "EN->NE"\n',
+    '    cross_results.append(r_en_ne)\n',
+    '\n',
+    '# 2) Train NE, test EN (transfer NE->EN)\n',
+    'print("\\n[2] Train NE, Test EN (cross-lingual transfer)")\n',
+    'ne_ckpt = os.path.join(OUTPUT_DIR, "checkpoints", "NE-only_best.pt")\n',
+    'if os.path.exists(ne_ckpt):\n',
+    '    ckpt = torch.load(ne_ckpt, map_location=DEVICE)\n',
+    '    from transformers import AutoModel\n',
+    '    model_ne = AutoModel.from_pretrained("google/siglip2-so400m-patch14-384").to(DEVICE)\n',
+    '    model_ne.load_state_dict(ckpt["model_state"])\n',
+    '    model_ne.eval()\n',
+    '    agg_ne = MeanPooling().to(DEVICE)\n',
+    '    with torch.no_grad():\n',
+    '        gallery = agg_ne(frame_embs[unique_vids].to(DEVICE)).cpu()\n',
+    '        gallery = F.normalize(gallery, dim=1)\n',
+    '        r = eval_single(text_en, gallery, gallery_to_query)\n',
+    '        r["direction"] = "NE->EN"\n',
+    '        cross_results.append(r)\n',
+    '        r1 = r.get("R@1", 0)\n',
+    '        rstr = " | ".join(f"{k}={v:.4f}" for k, v in sorted(r.items()) if k != "direction")\n',
+    '        print(f"  NE->EN: R@1={r1:.4f} | {rstr}")\n',
+    '    del model_ne; torch.cuda.empty_cache()\n',
+    'else:\n',
+    '    print("  NE-only checkpoint not found -- will train from scratch")\n',
+    '    r_ne_en = train_and_eval("NE-for-EN", text_en, gallery_to_query, config)\n',
+    '    r_ne_en["direction"] = "NE->EN"\n',
+    '    cross_results.append(r_ne_en)\n',
+    '\n',
+    '# 3) Bilingual model eval on both languages\n',
+    'print("\\n[3] Bilingual model evaluation")\n',
+    'bi_ckpt = os.path.join(OUTPUT_DIR, "checkpoints", "Bilingual_best.pt")\n',
+    'if os.path.exists(bi_ckpt):\n',
+    '    ckpt = torch.load(bi_ckpt, map_location=DEVICE)\n',
+    '    from transformers import AutoModel\n',
+    '    model_bi = AutoModel.from_pretrained("google/siglip2-so400m-patch14-384").to(DEVICE)\n',
+    '    model_bi.load_state_dict(ckpt["model_state"])\n',
+    '    model_bi.eval()\n',
+    '    agg_bi = MeanPooling().to(DEVICE)\n',
+    '    with torch.no_grad():\n',
+    '        gallery = agg_bi(frame_embs[unique_vids].to(DEVICE)).cpu()\n',
+    '        gallery = F.normalize(gallery, dim=1)\n',
+    '        for lang, te, ln in [("en", text_en, "EN"), ("ne", text_ne, "NE")]:\n',
+    '            r = eval_single(te, gallery, gallery_to_query)\n',
+    '            r["direction"] = f"Bilingual->{ln}"\n',
+    '            cross_results.append(r)\n',
+    '            r1 = r.get("R@1", 0)\n',
+    '            print(f"  Bilingual->{ln}: R@1={r1:.4f}")\n',
+    '    del model_bi; torch.cuda.empty_cache()\n',
+    '\n',
+    '# save cross-lingual results\n',
+    'cross_df = pd.DataFrame(cross_results)\n',
+    'cross_df.to_csv(CROSS_CSV, index=False)\n',
+    'print("\\nCross-lingual results:")\n',
+    'print(cross_df.to_string(index=False))',
+]
+
+nb["cells"][19]["source"] = new_lines
+
+with open(path, "w", encoding="utf-8") as f:
+    json.dump(nb, f, indent=1, ensure_ascii=False)
+
+print("Cross-lingual cell patched successfully")

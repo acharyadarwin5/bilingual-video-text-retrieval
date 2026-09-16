@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "Bilingual Video–Text Retrieval (Nepali–English) — REGICON"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Saud
+    given-names: Shivram
+    email: saudshivram373@gmail.com
+identifiers:
+  - type: url
+    value: https://github.com/shivramsaud/bilingual-video-text-retrieval
+    description: GitHub repository
+repository-code: https://github.com/shivramsaud/bilingual-video-text-retrieval
+abstract: >
+  Bilingual Nepali–English video–text retrieval benchmark for REGICON.
+  4,246 caption–video pairs (750 captioned videos), 277 configurations
+  across SigLIP2 (SO400M/14-384), CLIP4Clip+M-CLIP, and X-CLIP (CFCT).
+  Includes source-stratified splits, temporal aggregation bake-offs,
+  trainable heads, and LoRA fine-tuning with Kaggle T4 reproducibility.
+keywords:
+  - video-text retrieval
+  - bilingual retrieval
+  - Nepali
+  - low-resource
+  - SigLIP2
+  - CLIP4Clip
+  - X-CLIP
+  - multilingual
+  - REGICON
+license: MIT
+version: 1.0.0
+date-released: 2026-09-16
+preferred-citation:
+  type: conference-paper
+  title: "Bilingual Video-Text Retrieval for Nepali-English: SigLIP2, CLIP4Clip and X-CLIP Benchmark"
+  authors:
+    - family-names: Saud
+      given-names: Shivram
+  collection-title: REGICON
+  year: 2026
+  notes: "4,246 bilingual pairs, 750 videos, 277 configurations"

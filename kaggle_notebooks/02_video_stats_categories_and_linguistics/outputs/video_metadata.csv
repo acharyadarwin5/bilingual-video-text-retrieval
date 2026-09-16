@@ -1,0 +1,852 @@
+video_filename,width,height,fps,duration_s,n_frames,aspect,source
+clipss (128).mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+clipss (131).mp4,1920,1080,30.0,10.5,315,1.778,unique_videos
+clipss (9).mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+damaha (122).mp4,1280,720,30.0,5.0,150,1.778,unique_videos
+damaha (387).mp4,640,480,25.02,5.036,126,1.333,unique_videos
+damaha (410).mp4,1920,1080,30.0,5.0,150,1.778,unique_videos
+damaha (429).mp4,1920,1080,30.0,5.0,150,1.778,unique_videos
+damaha (54).mp4,1920,1080,30.0,5.0,150,1.778,unique_videos
+deuda (151).mp4,1920,1080,25.0,5.0,125,1.778,unique_videos
+deuda (18).mp4,1920,1080,23.98,5.004,120,1.778,unique_videos
+deuda (218).mp4,2560,1440,25.0,5.0,125,1.778,unique_videos
+deuda (340).mp4,2560,1440,29.97,5.005,150,1.778,unique_videos
+deuda (397).mp4,2560,1440,29.97,5.005,150,1.778,unique_videos
+deuda (532).mp4,1920,1080,50.0,5.0,250,1.778,unique_videos
+deuda (578).mp4,1920,1080,29.97,5.005,150,1.778,unique_videos
+deuda (602).mp4,1920,1080,50.0,5.0,250,1.778,unique_videos
+deuda (66).mp4,3840,2160,25.0,5.0,125,1.778,unique_videos
+deuda (669).mp4,1280,720,24.0,5.0,120,1.778,unique_videos
+deuda (73).mp4,1920,1080,25.0,5.0,125,1.778,unique_videos
+deuda (77).mp4,1920,1080,25.0,5.0,125,1.778,unique_videos
+gaura (141).mp4,1920,1080,50.0,5.0,250,1.778,unique_videos
+gaura (265).mp4,1920,1080,30.0,5.0,150,1.778,unique_videos
+gaura (61).mp4,2560,1440,29.97,5.005,150,1.778,unique_videos
+gaura (94).mp4,1920,1080,25.0,5.0,125,1.778,unique_videos
+lakhe (273).mp4,1280,720,14.5,5.034,73,1.778,unique_videos
+lakhe (557).mp4,1280,720,30.0,5.0,150,1.778,unique_videos
+lakhe (57).mp4,1920,1080,29.97,5.005,150,1.778,unique_videos
+lakhe (619).mp4,1920,1080,29.97,5.005,150,1.778,unique_videos
+lakhe (639).mp4,1080,1920,30.0,5.0,150,0.562,unique_videos
+lakhe (693).mp4,1920,1080,30.0,5.0,150,1.778,unique_videos
+lakhe (731).mp4,1920,1080,25.0,5.0,125,1.778,unique_videos
+lakhe (771).mp4,1920,1080,29.97,5.005,150,1.778,unique_videos
+other_clip_1168.mp4,1920,1080,30.0,6.8,204,1.778,unique_videos
+other_clip_1216.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+other_clip_1253.mp4,1920,1080,30.0,10.967,329,1.778,unique_videos
+other_clip_1273.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+other_clip_1309.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+other_clip_1320.mp4,1920,1080,30.0,5.833,175,1.778,unique_videos
+other_clip_1331.mp4,1920,1080,30.0,9.467,284,1.778,unique_videos
+other_clip_1422.mp4,1920,1080,30.0,4.5,135,1.778,unique_videos
+other_clip_194.mp4,1920,1080,30.0,10.833,325,1.778,unique_videos
+other_clip_271.mp4,1920,1080,30.0,11.267,338,1.778,unique_videos
+other_clip_279.mp4,1920,1080,30.0,9.267,278,1.778,unique_videos
+other_clip_334.mp4,1920,1080,30.0,6.8,204,1.778,unique_videos
+other_clip_452.mp4,1920,1080,30.0,11.967,359,1.778,unique_videos
+other_clip_466.mp4,1920,1080,30.0,11.633,349,1.778,unique_videos
+other_clip_544.mp4,1920,1080,30.0,7.767,233,1.778,unique_videos
+other_clip_562.mp4,1920,1080,30.0,10.267,308,1.778,unique_videos
+other_clip_667.mp4,1920,1080,30.0,6.7,201,1.778,unique_videos
+other_clip_782.mp4,1920,1080,30.0,8.733,262,1.778,unique_videos
+other_video_2_clip_797.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+other_video_2_clip_825.mp4,1920,1080,30.0,12.333,370,1.778,unique_videos
+other_video_2_clip_842.mp4,1920,1080,30.0,8.5,255,1.778,unique_videos
+other_video_2_clip_855.mp4,1920,1080,30.0,10.9,327,1.778,unique_videos
+other_video_2_clip_972.mp4,1920,1080,30.0,16.267,488,1.778,unique_videos
+other_video_3_clip_122.mp4,1920,1080,60.0,9.883,593,1.778,unique_videos
+other_video_3_clip_359.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+other_video_4_clip_105.mp4,1920,1080,60.0,11.733,704,1.778,unique_videos
+other_video_4_clip_115.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+other_video_4_clip_287.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+other_video_4_clip_448.mp4,1920,1080,60.0,6.55,393,1.778,unique_videos
+other_video_4_clip_492.mp4,1920,1080,60.0,8.9,534,1.778,unique_videos
+other_video_5_clip_084.mp4,1920,1080,60.0,13.517,811,1.778,unique_videos
+other_video_5_clip_297.mp4,1920,1080,60.0,11.5,690,1.778,unique_videos
+other_video_5_clip_396.mp4,1920,1080,60.0,10.4,624,1.778,unique_videos
+other_video_5_clip_399.mp4,1920,1080,60.0,10.5,630,1.778,unique_videos
+other_video_5_clip_524.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+other_video_5_clip_762.mp4,1920,1080,60.0,10.833,650,1.778,unique_videos
+other_video_5_clip_780.mp4,1920,1080,60.0,10.8,648,1.778,unique_videos
+other_video_6_clip_042.mp4,1920,1080,60.0,10.983,659,1.778,unique_videos
+other_video_6_clip_166.mp4,1920,1080,60.0,8.767,526,1.778,unique_videos
+other_video_6_clip_178.mp4,1920,1080,60.0,13.2,792,1.778,unique_videos
+other_video_6_clip_356.mp4,1920,1080,60.0,12.083,725,1.778,unique_videos
+other_video_6_clip_468.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+other_video_6_clip_556.mp4,1920,1080,60.0,10.083,605,1.778,unique_videos
+other_video_7_clip_200.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+other_video_7_clip_222.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+other_video_7_clip_280.mp4,1920,1080,60.0,9.583,575,1.778,unique_videos
+other_video_7_clip_591.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+other_video_7_clip_747.mp4,1920,1080,60.0,6.433,386,1.778,unique_videos
+other_video_7_clip_889.mp4,1920,1080,60.0,10.05,603,1.778,unique_videos
+other_video_7_clip_937.mp4,1920,1080,60.0,10.017,601,1.778,unique_videos
+other_video_7_clip_942.mp4,1920,1080,60.0,11.367,682,1.778,unique_videos
+other_video_7_clip_987.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+other_video_8_clip_317.mp4,1920,1080,30.0,10.433,313,1.778,unique_videos
+other_video_8_clip_656.mp4,1920,1080,30.0,9.067,272,1.778,unique_videos
+other_video_9_clip_021.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+other_video_9_clip_187.mp4,1920,1080,30.0,13.633,409,1.778,unique_videos
+other_video_9_clip_278.mp4,1920,1080,30.0,12.5,375,1.778,unique_videos
+other_video_9_clip_316.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+other_video_9_clip_355.mp4,1920,1080,30.0,14.5,435,1.778,unique_videos
+other_video_9_clip_418.mp4,1920,1080,30.0,5.5,165,1.778,unique_videos
+other_video_9_clip_468.mp4,1920,1080,30.0,7.9,237,1.778,unique_videos
+other_video_9_clip_634.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+other_video_9_clip_686.mp4,1920,1080,30.0,9.433,283,1.778,unique_videos
+other_video_9_clip_831.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+other_video_9_clip_924.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_others (10)_clip_083.mp4,1920,1080,24.0,2.833,68,1.778,unique_videos
+others123_others (10)_clip_136.mp4,1920,1080,24.0,13.917,334,1.778,unique_videos
+others123_others (10)_clip_375.mp4,1920,1080,24.0,10.417,250,1.778,unique_videos
+others123_others (101)_clip_106.mp4,1920,1080,29.97,11.378,341,1.778,unique_videos
+others123_others (101)_clip_110.mp4,1920,1080,29.97,10.043,301,1.778,unique_videos
+others123_others (101)_clip_149.mp4,1920,1080,29.97,13.614,408,1.778,unique_videos
+others123_others (102)_clip_103.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (103)_clip_026.mp4,1920,1080,29.97,15.415,462,1.778,unique_videos
+others123_others (103)_clip_126.mp4,1920,1080,29.97,8.508,255,1.778,unique_videos
+others123_others (104)_clip_082.mp4,1920,1080,29.97,10.21,306,1.778,unique_videos
+others123_others (104)_clip_142.mp4,1920,1080,29.97,10.043,301,1.778,unique_videos
+others123_others (104)_clip_145.mp4,1920,1080,29.97,11.445,343,1.778,unique_videos
+others123_others (104)_clip_159.mp4,1920,1080,29.97,6.807,204,1.778,unique_videos
+others123_others (105)_clip_192.mp4,1920,1080,25.0,9.84,246,1.778,unique_videos
+others123_others (105)_clip_231.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+others123_others (107)_clip_010.mp4,1920,1080,29.97,4.571,137,1.778,unique_videos
+others123_others (107)_clip_017.mp4,1920,1080,29.97,12.412,372,1.778,unique_videos
+others123_others (107)_clip_050.mp4,1920,1080,29.97,14.681,440,1.778,unique_videos
+others123_others (108)_clip_176.mp4,1920,1080,29.97,8.141,244,1.778,unique_videos
+others123_others (109)_clip_125.mp4,1920,1080,25.0,4.04,101,1.778,unique_videos
+others123_others (109)_clip_128.mp4,1920,1080,25.0,12.68,317,1.778,unique_videos
+others123_others (109)_clip_144.mp4,1920,1080,25.0,10.04,251,1.778,unique_videos
+others123_others (11)_clip_003.mp4,1920,1080,24.0,10.292,247,1.778,unique_videos
+others123_others (11)_clip_016.mp4,1920,1080,24.0,9.917,238,1.778,unique_videos
+others123_others (11)_clip_213.mp4,1920,1080,24.0,7.292,175,1.778,unique_videos
+others123_others (110)_clip_160.mp4,1920,1080,29.97,9.943,298,1.778,unique_videos
+others123_others (110)_clip_181.mp4,1920,1080,29.97,8.041,241,1.778,unique_videos
+others123_others (111)_clip_120.mp4,1920,1080,25.0,7.84,196,1.778,unique_videos
+others123_others (112)_clip_025.mp4,1920,1080,25.0,8.44,211,1.778,unique_videos
+others123_others (112)_clip_122.mp4,1920,1080,25.0,8.68,217,1.778,unique_videos
+others123_others (113)_clip_058.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+others123_others (113)_clip_112.mp4,1920,1080,25.0,9.64,241,1.778,unique_videos
+others123_others (114)_clip_079.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+others123_others (114)_clip_133.mp4,1920,1080,25.0,8.76,219,1.778,unique_videos
+others123_others (115)_clip_042.mp4,1920,1080,25.0,9.56,239,1.778,unique_videos
+others123_others (116)_clip_038.mp4,1920,1080,25.0,10.04,251,1.778,unique_videos
+others123_others (116)_clip_052.mp4,1920,1080,25.0,7.68,192,1.778,unique_videos
+others123_others (117)_clip_057.mp4,1920,1080,25.0,9.56,239,1.778,unique_videos
+others123_others (119)_clip_015.mp4,1920,1080,25.0,13.56,339,1.778,unique_videos
+others123_others (119)_clip_118.mp4,1920,1080,25.0,8.96,224,1.778,unique_videos
+others123_others (12)_clip_036.mp4,1920,1080,23.98,7.09,170,1.778,unique_videos
+others123_others (12)_clip_100.mp4,1920,1080,23.98,16.016,384,1.778,unique_videos
+others123_others (120)_clip_096.mp4,1920,1080,25.0,10.36,259,1.778,unique_videos
+others123_others (121)_clip_060.mp4,1920,1080,25.0,12.08,302,1.778,unique_videos
+others123_others (121)_clip_100.mp4,1920,1080,25.0,10.16,254,1.778,unique_videos
+others123_others (121)_clip_109.mp4,1920,1080,25.0,10.2,255,1.778,unique_videos
+others123_others (121)_clip_137.mp4,1920,1080,25.0,11.96,299,1.778,unique_videos
+others123_others (122)_clip_114.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+others123_others (129)_clip_000.mp4,720,1280,29.92,13.07,391,0.562,unique_videos
+others123_others (13)_clip_120.mp4,1920,1080,23.98,6.048,145,1.778,unique_videos
+others123_others (13)_clip_128.mp4,1920,1080,23.98,18.518,444,1.778,unique_videos
+others123_others (14)_clip_061.mp4,1920,1080,24.0,10.417,250,1.778,unique_videos
+others123_others (14)_clip_103.mp4,1920,1080,24.0,2.125,51,1.778,unique_videos
+others123_others (142)_clip_002.mp4,608,1080,29.97,8.342,250,0.563,unique_videos
+others123_others (15)_clip_028.mp4,1920,1080,23.98,8.258,198,1.778,unique_videos
+others123_others (15)_clip_177.mp4,1920,1080,23.98,10.427,250,1.778,unique_videos
+others123_others (15)_clip_328.mp4,1920,1080,23.98,13.639,327,1.778,unique_videos
+others123_others (16)_clip_002.mp4,1920,1080,23.98,4.421,106,1.778,unique_videos
+others123_others (16)_clip_050.mp4,1920,1080,23.98,8.8,211,1.778,unique_videos
+others123_others (16)_clip_136.mp4,1920,1080,23.98,8.133,195,1.778,unique_videos
+others123_others (17)_clip_071.mp4,1920,1080,24.0,9.292,223,1.778,unique_videos
+others123_others (17)_clip_074.mp4,1920,1080,24.0,11.083,266,1.778,unique_videos
+others123_others (18)_clip_042.mp4,1920,1080,24.0,9.625,231,1.778,unique_videos
+others123_others (18)_clip_057.mp4,1920,1080,24.0,7.083,170,1.778,unique_videos
+others123_others (18)_clip_135.mp4,1920,1080,24.0,3.333,80,1.778,unique_videos
+others123_others (18)_clip_233.mp4,1920,1080,24.0,10.417,250,1.778,unique_videos
+others123_others (19)_clip_083.mp4,1920,1080,23.98,10.26,246,1.778,unique_videos
+others123_others (19)_clip_185.mp4,1920,1080,23.98,9.843,236,1.778,unique_videos
+others123_others (21)_clip_002.mp4,1920,1080,24.0,13.833,332,1.778,unique_videos
+others123_others (22)_clip_027.mp4,1280,720,24.0,15.375,369,1.778,unique_videos
+others123_others (23)_clip_000.mp4,1920,1080,24.0,12.458,299,1.778,unique_videos
+others123_others (23)_clip_006.mp4,1920,1080,24.0,14.167,340,1.778,unique_videos
+others123_others (23)_clip_085.mp4,1920,1080,24.0,8.583,206,1.778,unique_videos
+others123_others (25)_clip_037.mp4,1920,1080,24.0,9.167,220,1.778,unique_videos
+others123_others (26)_clip_041.mp4,1920,1080,24.0,9.542,229,1.778,unique_videos
+others123_others (27)_clip_019.mp4,1920,1080,24.0,11.458,275,1.778,unique_videos
+others123_others (28)_clip_005.mp4,1920,1080,24.0,13.5,324,1.778,unique_videos
+others123_others (28)_clip_007.mp4,1920,1080,24.0,7.958,191,1.778,unique_videos
+others123_others (28)_clip_074.mp4,1920,1080,24.0,10.417,250,1.778,unique_videos
+others123_others (28)_clip_112.mp4,1920,1080,24.0,5.458,131,1.778,unique_videos
+others123_others (3)_clip_122.mp4,1920,1080,23.98,11.72,281,1.778,unique_videos
+others123_others (3)_clip_166.mp4,1920,1080,23.98,10.427,250,1.778,unique_videos
+others123_others (3)_clip_511.mp4,1920,1080,23.98,11.345,272,1.778,unique_videos
+others123_others (30)_clip_042.mp4,1920,1080,29.97,10.077,302,1.778,unique_videos
+others123_others (30)_clip_179.mp4,1920,1080,29.97,12.379,371,1.778,unique_videos
+others123_others (30)_clip_199.mp4,1920,1080,29.97,15.349,460,1.778,unique_videos
+others123_others (31)_clip_037.mp4,1920,1080,29.97,7.941,238,1.778,unique_videos
+others123_others (31)_clip_040.mp4,1920,1080,29.97,9.51,285,1.778,unique_videos
+others123_others (31)_clip_049.mp4,1920,1080,29.97,5.105,153,1.778,unique_videos
+others123_others (31)_clip_091.mp4,1920,1080,29.97,12.379,371,1.778,unique_videos
+others123_others (31)_clip_129.mp4,1920,1080,29.97,7.774,233,1.778,unique_videos
+others123_others (31)_clip_168.mp4,1920,1080,29.97,11.044,331,1.778,unique_videos
+others123_others (31)_clip_229.mp4,1920,1080,29.97,11.645,349,1.778,unique_videos
+others123_others (31)_clip_247.mp4,1920,1080,29.97,5.973,179,1.778,unique_videos
+others123_others (31)_clip_309.mp4,1920,1080,29.97,15.549,466,1.778,unique_videos
+others123_others (31)_clip_332.mp4,1920,1080,29.97,9.009,270,1.778,unique_videos
+others123_others (32)_clip_167.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (33)_clip_076.mp4,1920,1080,29.97,10.41,312,1.778,unique_videos
+others123_others (33)_clip_150.mp4,1920,1080,29.97,8.008,240,1.778,unique_videos
+others123_others (33)_clip_156.mp4,1920,1080,29.97,11.178,335,1.778,unique_videos
+others123_others (33)_clip_170.mp4,1920,1080,29.97,4.338,130,1.778,unique_videos
+others123_others (34)_clip_197.mp4,1920,1080,29.97,14.982,449,1.778,unique_videos
+others123_others (34)_clip_219.mp4,1920,1080,29.97,10.944,328,1.778,unique_videos
+others123_others (34)_clip_280.mp4,1920,1080,29.97,6.44,193,1.778,unique_videos
+others123_others (34)_clip_285.mp4,1920,1080,29.97,9.643,289,1.778,unique_videos
+others123_others (35)_clip_002.mp4,1920,1080,29.97,10.177,305,1.778,unique_videos
+others123_others (35)_clip_008.mp4,1920,1080,29.97,5.205,156,1.778,unique_videos
+others123_others (35)_clip_035.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (35)_clip_126.mp4,1920,1080,29.97,9.243,277,1.778,unique_videos
+others123_others (35)_clip_161.mp4,1920,1080,29.97,11.578,347,1.778,unique_videos
+others123_others (36)_clip_095.mp4,1920,1080,29.97,6.907,207,1.778,unique_videos
+others123_others (36)_clip_160.mp4,1920,1080,29.97,7.574,227,1.778,unique_videos
+others123_others (36)_clip_234.mp4,1920,1080,29.97,11.311,339,1.778,unique_videos
+others123_others (36)_clip_268.mp4,1920,1080,29.97,7.608,228,1.778,unique_videos
+others123_others (36)_clip_301.mp4,1920,1080,29.97,10.744,322,1.778,unique_videos
+others123_others (36)_clip_321.mp4,1920,1080,29.97,13.413,402,1.778,unique_videos
+others123_others (37)_clip_266.mp4,1920,1080,29.97,10.677,320,1.778,unique_videos
+others123_others (38)_clip_011.mp4,1920,1080,29.97,13.413,402,1.778,unique_videos
+others123_others (38)_clip_071.mp4,1920,1080,29.97,11.011,330,1.778,unique_videos
+others123_others (38)_clip_113.mp4,1920,1080,29.97,7.241,217,1.778,unique_videos
+others123_others (38)_clip_419.mp4,1920,1080,29.97,8.075,242,1.778,unique_videos
+others123_others (4)_clip_021.mp4,1920,1080,23.98,8.175,196,1.778,unique_videos
+others123_others (4)_clip_032.mp4,1920,1080,23.98,10.886,261,1.778,unique_videos
+others123_others (4)_clip_052.mp4,1920,1080,23.98,8.05,193,1.778,unique_videos
+others123_others (4)_clip_373.mp4,1920,1080,23.98,10.677,256,1.778,unique_videos
+others123_others (4)_clip_383.mp4,1920,1080,23.98,12.471,299,1.778,unique_videos
+others123_others (4)_clip_415.mp4,1920,1080,23.98,2.878,69,1.778,unique_videos
+others123_others (4)_clip_430.mp4,1920,1080,23.98,11.303,271,1.778,unique_videos
+others123_others (40)_clip_035.mp4,1920,1080,29.97,11.345,340,1.778,unique_videos
+others123_others (40)_clip_092.mp4,1920,1080,29.97,17.184,515,1.778,unique_videos
+others123_others (40)_clip_157.mp4,1920,1080,29.97,5.572,167,1.778,unique_videos
+others123_others (41)_clip_000.mp4,1920,1080,29.97,10.043,301,1.778,unique_videos
+others123_others (41)_clip_054.mp4,1920,1080,29.97,7.975,239,1.778,unique_videos
+others123_others (41)_clip_064.mp4,1920,1080,29.97,13.747,412,1.778,unique_videos
+others123_others (41)_clip_073.mp4,1920,1080,29.97,6.74,202,1.778,unique_videos
+others123_others (41)_clip_152.mp4,1920,1080,29.97,3.704,111,1.778,unique_videos
+others123_others (41)_clip_214.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (41)_clip_241.mp4,1920,1080,29.97,10.878,326,1.778,unique_videos
+others123_others (41)_clip_276.mp4,1920,1080,29.97,15.115,453,1.778,unique_videos
+others123_others (41)_clip_355.mp4,1920,1080,29.97,10.11,303,1.778,unique_videos
+others123_others (42)_clip_029.mp4,1920,1080,29.97,13.714,411,1.778,unique_videos
+others123_others (42)_clip_034.mp4,1920,1080,29.97,7.207,216,1.778,unique_videos
+others123_others (42)_clip_039.mp4,1920,1080,29.97,15.916,477,1.778,unique_videos
+others123_others (42)_clip_158.mp4,1920,1080,29.97,8.175,245,1.778,unique_videos
+others123_others (42)_clip_216.mp4,1920,1080,29.97,10.377,311,1.778,unique_videos
+others123_others (42)_clip_256.mp4,1920,1080,29.97,7.875,236,1.778,unique_videos
+others123_others (42)_clip_270.mp4,1920,1080,29.97,6.54,196,1.778,unique_videos
+others123_others (43)_clip_011.mp4,1920,1080,29.97,8.275,248,1.778,unique_videos
+others123_others (43)_clip_045.mp4,1920,1080,29.97,8.475,254,1.778,unique_videos
+others123_others (43)_clip_046.mp4,1920,1080,29.97,8.542,256,1.778,unique_videos
+others123_others (44)_clip_009.mp4,1920,1080,29.97,10.043,301,1.778,unique_videos
+others123_others (44)_clip_100.mp4,1920,1080,29.97,10.711,321,1.778,unique_videos
+others123_others (44)_clip_188.mp4,1920,1080,29.97,8.208,246,1.778,unique_videos
+others123_others (45)_clip_000.mp4,1080,1920,29.97,11.178,335,0.562,unique_videos
+others123_others (47)_clip_014.mp4,1920,1080,29.97,7.608,228,1.778,unique_videos
+others123_others (47)_clip_194.mp4,1920,1080,29.97,6.807,204,1.778,unique_videos
+others123_others (48)_clip_172.mp4,1920,1080,29.97,10.143,304,1.778,unique_videos
+others123_others (49)_clip_047.mp4,1920,1080,29.97,9.543,286,1.778,unique_videos
+others123_others (49)_clip_091.mp4,1920,1080,29.97,11.345,340,1.778,unique_videos
+others123_others (5)_clip_088.mp4,1920,1080,23.98,14.765,354,1.778,unique_videos
+others123_others (5)_clip_125.mp4,1920,1080,23.98,11.303,271,1.778,unique_videos
+others123_others (50)_clip_011.mp4,1920,1080,29.97,8.842,265,1.778,unique_videos
+others123_others (50)_clip_181.mp4,1920,1080,29.97,15.883,476,1.778,unique_videos
+others123_others (50)_clip_197.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (52)_clip_123.mp4,1920,1080,29.97,8.075,242,1.778,unique_videos
+others123_others (54)_clip_104.mp4,1920,1080,25.0,12.36,309,1.778,unique_videos
+others123_others (55)_clip_039.mp4,1920,1080,29.97,10.944,328,1.778,unique_videos
+others123_others (55)_clip_055.mp4,1920,1080,29.97,8.475,254,1.778,unique_videos
+others123_others (55)_clip_107.mp4,1920,1080,29.97,12.479,374,1.778,unique_videos
+others123_others (55)_clip_113.mp4,1920,1080,29.97,10.277,308,1.778,unique_videos
+others123_others (55)_clip_131.mp4,1920,1080,29.97,10.944,328,1.778,unique_videos
+others123_others (56)_clip_112.mp4,1920,1080,29.97,13.614,408,1.778,unique_videos
+others123_others (56)_clip_190.mp4,1920,1080,29.97,8.041,241,1.778,unique_videos
+others123_others (57)_clip_027.mp4,1920,1080,29.97,7.941,238,1.778,unique_videos
+others123_others (57)_clip_055.mp4,1920,1080,29.97,6.74,202,1.778,unique_videos
+others123_others (57)_clip_176.mp4,1920,1080,29.97,15.349,460,1.778,unique_videos
+others123_others (58)_clip_017.mp4,1920,1080,29.97,10.177,305,1.778,unique_videos
+others123_others (58)_clip_018.mp4,1920,1080,29.97,10.077,302,1.778,unique_videos
+others123_others (59)_clip_007.mp4,1920,1080,29.97,11.945,358,1.778,unique_videos
+others123_others (59)_clip_167.mp4,1920,1080,29.97,5.873,176,1.778,unique_videos
+others123_others (59)_clip_280.mp4,1920,1080,29.97,7.007,210,1.778,unique_videos
+others123_others (6)_clip_281.mp4,1920,1080,24.0,12.792,307,1.778,unique_videos
+others123_others (60)_clip_221.mp4,1920,1080,29.97,14.681,440,1.778,unique_videos
+others123_others (61)_clip_020.mp4,1920,1080,29.97,8.308,249,1.778,unique_videos
+others123_others (61)_clip_189.mp4,1920,1080,29.97,9.843,295,1.778,unique_videos
+others123_others (61)_clip_293.mp4,1920,1080,29.97,8.475,254,1.778,unique_videos
+others123_others (62)_clip_014.mp4,1920,1080,29.97,11.645,349,1.778,unique_videos
+others123_others (62)_clip_029.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (62)_clip_223.mp4,1920,1080,29.97,14.548,436,1.778,unique_videos
+others123_others (62)_clip_284.mp4,1920,1080,29.97,7.808,234,1.778,unique_videos
+others123_others (63)_clip_030.mp4,1920,1080,29.97,10.644,319,1.778,unique_videos
+others123_others (63)_clip_034.mp4,1920,1080,29.97,9.076,272,1.778,unique_videos
+others123_others (63)_clip_278.mp4,1920,1080,29.97,9.51,285,1.778,unique_videos
+others123_others (64)_clip_098.mp4,1920,1080,29.97,15.549,466,1.778,unique_videos
+others123_others (64)_clip_192.mp4,1920,1080,29.97,11.044,331,1.778,unique_videos
+others123_others (64)_clip_232.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (64)_clip_311.mp4,1920,1080,29.97,15.983,479,1.778,unique_videos
+others123_others (66)_clip_024.mp4,1920,1080,29.97,9.309,279,1.778,unique_videos
+others123_others (67)_clip_096.mp4,1920,1080,29.97,11.545,346,1.778,unique_videos
+others123_others (67)_clip_188.mp4,1920,1080,29.97,10.21,306,1.778,unique_videos
+others123_others (67)_clip_281.mp4,1920,1080,29.97,5.539,166,1.778,unique_videos
+others123_others (68)_clip_120.mp4,1920,1080,29.97,5.639,169,1.778,unique_videos
+others123_others (68)_clip_169.mp4,1920,1080,29.97,5.839,175,1.778,unique_videos
+others123_others (68)_clip_192.mp4,1920,1080,29.97,7.908,237,1.778,unique_videos
+others123_others (68)_clip_212.mp4,1920,1080,29.97,11.912,357,1.778,unique_videos
+others123_others (68)_clip_334.mp4,1920,1080,29.97,14.748,442,1.778,unique_videos
+others123_others (69)_clip_013.mp4,1920,1080,29.97,15.749,472,1.778,unique_videos
+others123_others (69)_clip_131.mp4,1920,1080,29.97,9.51,285,1.778,unique_videos
+others123_others (69)_clip_231.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (7)_clip_019.mp4,1920,1080,24.0,12.167,292,1.778,unique_videos
+others123_others (7)_clip_043.mp4,1920,1080,24.0,8.167,196,1.778,unique_videos
+others123_others (7)_clip_146.mp4,1920,1080,24.0,8.417,202,1.778,unique_videos
+others123_others (7)_clip_224.mp4,1920,1080,24.0,9.167,220,1.778,unique_videos
+others123_others (7)_clip_305.mp4,1920,1080,24.0,14.125,339,1.778,unique_videos
+others123_others (7)_clip_336.mp4,1920,1080,24.0,10.083,242,1.778,unique_videos
+others123_others (71)_clip_037.mp4,1920,1080,29.97,9.276,278,1.778,unique_videos
+others123_others (71)_clip_056.mp4,1920,1080,29.97,10.677,320,1.778,unique_videos
+others123_others (71)_clip_065.mp4,1920,1080,29.97,5.539,166,1.778,unique_videos
+others123_others (72)_clip_000.mp4,1920,1080,29.97,10.477,314,1.778,unique_videos
+others123_others (72)_clip_142.mp4,1920,1080,29.97,6.907,207,1.778,unique_videos
+others123_others (73)_clip_177.mp4,1920,1080,29.97,12.145,364,1.778,unique_videos
+others123_others (74)_clip_066.mp4,1920,1080,29.97,8.308,249,1.778,unique_videos
+others123_others (75)_clip_041.mp4,1920,1080,29.97,8.408,252,1.778,unique_videos
+others123_others (76)_clip_033.mp4,1920,1080,29.97,13.68,410,1.778,unique_videos
+others123_others (76)_clip_144.mp4,1920,1080,29.97,11.812,354,1.778,unique_videos
+others123_others (77)_clip_096.mp4,1920,1080,29.97,4.204,126,1.778,unique_videos
+others123_others (77)_clip_134.mp4,1920,1080,29.97,9.042,271,1.778,unique_videos
+others123_others (77)_clip_145.mp4,1920,1080,29.97,12.279,368,1.778,unique_videos
+others123_others (78)_clip_085.mp4,1920,1080,29.97,5.372,161,1.778,unique_videos
+others123_others (78)_clip_219.mp4,1920,1080,29.97,7.207,216,1.778,unique_videos
+others123_others (78)_clip_239.mp4,1920,1080,29.97,13.347,400,1.778,unique_videos
+others123_others (78)_clip_260.mp4,1920,1080,29.97,17.084,512,1.778,unique_videos
+others123_others (78)_clip_296.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (79)_clip_204.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (79)_clip_231.mp4,1920,1080,29.97,6.373,191,1.778,unique_videos
+others123_others (8)_clip_001.mp4,1920,1080,24.0,10.542,253,1.778,unique_videos
+others123_others (8)_clip_100.mp4,1920,1080,24.0,18.833,452,1.778,unique_videos
+others123_others (8)_clip_141.mp4,1920,1080,24.0,10.375,249,1.778,unique_videos
+others123_others (8)_clip_181.mp4,1920,1080,24.0,12.958,311,1.778,unique_videos
+others123_others (8)_clip_265.mp4,1920,1080,24.0,14.042,337,1.778,unique_videos
+others123_others (80)_clip_207.mp4,1920,1080,29.97,10.844,325,1.778,unique_videos
+others123_others (81)_clip_108.mp4,1920,1080,29.97,10.477,314,1.778,unique_videos
+others123_others (81)_clip_119.mp4,1920,1080,29.97,12.779,383,1.778,unique_videos
+others123_others (81)_clip_136.mp4,1920,1080,29.97,12.98,389,1.778,unique_videos
+others123_others (81)_clip_141.mp4,1920,1080,29.97,11.144,334,1.778,unique_videos
+others123_others (81)_clip_226.mp4,1920,1080,29.97,7.541,226,1.778,unique_videos
+others123_others (81)_clip_259.mp4,1920,1080,29.97,13.947,418,1.778,unique_videos
+others123_others (82)_clip_215.mp4,1920,1080,29.97,14.381,431,1.778,unique_videos
+others123_others (83)_clip_007.mp4,1920,1080,29.97,10.377,311,1.778,unique_videos
+others123_others (83)_clip_060.mp4,1920,1080,29.97,6.84,205,1.778,unique_videos
+others123_others (83)_clip_083.mp4,1920,1080,29.97,11.078,332,1.778,unique_videos
+others123_others (83)_clip_209.mp4,1920,1080,29.97,11.345,340,1.778,unique_videos
+others123_others (84)_clip_081.mp4,1920,1080,29.97,8.175,245,1.778,unique_videos
+others123_others (84)_clip_148.mp4,1920,1080,29.97,6.94,208,1.778,unique_videos
+others123_others (85)_clip_007.mp4,1920,1080,29.97,8.208,246,1.778,unique_videos
+others123_others (85)_clip_084.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (85)_clip_142.mp4,1920,1080,29.97,6.94,208,1.778,unique_videos
+others123_others (86)_clip_000.mp4,1920,1080,29.97,16.416,492,1.778,unique_videos
+others123_others (86)_clip_154.mp4,1920,1080,29.97,8.208,246,1.778,unique_videos
+others123_others (87)_clip_091.mp4,1920,1080,29.97,9.61,288,1.778,unique_videos
+others123_others (87)_clip_126.mp4,1920,1080,29.97,8.475,254,1.778,unique_videos
+others123_others (88)_clip_039.mp4,1920,1080,29.97,10.911,327,1.778,unique_videos
+others123_others (88)_clip_047.mp4,1920,1080,29.97,12.312,369,1.778,unique_videos
+others123_others (88)_clip_084.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (89)_clip_011.mp4,1920,1080,29.97,11.011,330,1.778,unique_videos
+others123_others (89)_clip_113.mp4,1920,1080,29.97,11.311,339,1.778,unique_videos
+others123_others (89)_clip_166.mp4,1920,1080,29.97,9.376,281,1.778,unique_videos
+others123_others (9)_clip_043.mp4,1920,1080,24.0,10.625,255,1.778,unique_videos
+others123_others (9)_clip_073.mp4,1920,1080,24.0,7.875,189,1.778,unique_videos
+others123_others (9)_clip_172.mp4,1920,1080,24.0,12.5,300,1.778,unique_videos
+others123_others (9)_clip_223.mp4,1920,1080,24.0,13.5,324,1.778,unique_videos
+others123_others (9)_clip_399.mp4,1920,1080,24.0,4.958,119,1.778,unique_videos
+others123_others (90)_clip_024.mp4,1920,1080,29.97,9.743,292,1.778,unique_videos
+others123_others (90)_clip_094.mp4,1920,1080,29.97,9.943,298,1.778,unique_videos
+others123_others (90)_clip_109.mp4,1920,1080,29.97,11.111,333,1.778,unique_videos
+others123_others (91)_clip_106.mp4,1920,1080,29.97,10.31,309,1.778,unique_videos
+others123_others (91)_clip_127.mp4,1920,1080,29.97,10.077,302,1.778,unique_videos
+others123_others (91)_clip_129.mp4,1920,1080,29.97,8.942,268,1.778,unique_videos
+others123_others (92)_clip_061.mp4,1920,1080,29.97,7.508,225,1.778,unique_videos
+others123_others (92)_clip_138.mp4,1920,1080,29.97,12.846,385,1.778,unique_videos
+others123_others (92)_clip_145.mp4,1920,1080,29.97,11.979,359,1.778,unique_videos
+others123_others (93)_clip_023.mp4,1920,1080,25.0,13.04,326,1.778,unique_videos
+others123_others (94)_clip_023.mp4,1920,1080,29.97,12.88,386,1.778,unique_videos
+others123_others (94)_clip_159.mp4,1920,1080,29.97,10.177,305,1.778,unique_videos
+others123_others (94)_clip_164.mp4,1920,1080,29.97,9.443,283,1.778,unique_videos
+others123_others (96)_clip_047.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (96)_clip_113.mp4,1920,1080,29.97,13.38,401,1.778,unique_videos
+others123_others (96)_clip_115.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (97)_clip_052.mp4,1920,1080,29.97,12.846,385,1.778,unique_videos
+others123_others (97)_clip_103.mp4,1920,1080,29.97,9.51,285,1.778,unique_videos
+others123_others (98)_clip_112.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+others123_others (99)_clip_063.mp4,1920,1080,29.97,11.912,357,1.778,unique_videos
+others123_others (99)_clip_067.mp4,1920,1080,29.97,12.546,376,1.778,unique_videos
+others123_video_11_clip_023.mp4,1920,1080,30.0,14.867,446,1.778,unique_videos
+others123_video_11_clip_1005.mp4,1920,1080,30.0,16.0,480,1.778,unique_videos
+others123_video_11_clip_1166.mp4,1920,1080,30.0,15.2,456,1.778,unique_videos
+others123_video_11_clip_1227.mp4,1920,1080,30.0,10.2,306,1.778,unique_videos
+others123_video_11_clip_1305.mp4,1920,1080,30.0,8.2,246,1.778,unique_videos
+others123_video_11_clip_255.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_11_clip_349.mp4,1920,1080,30.0,10.1,303,1.778,unique_videos
+others123_video_11_clip_636.mp4,1920,1080,30.0,12.233,367,1.778,unique_videos
+others123_video_11_clip_800.mp4,1920,1080,30.0,8.9,267,1.778,unique_videos
+others123_video_11_clip_835.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_11_clip_905.mp4,1920,1080,30.0,15.367,461,1.778,unique_videos
+others123_video_11_clip_988.mp4,1920,1080,30.0,6.2,186,1.778,unique_videos
+others123_video_12_clip_012.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_12_clip_043.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_12_clip_152.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_12_clip_587.mp4,1920,1080,30.0,13.067,392,1.778,unique_videos
+others123_video_12_clip_699.mp4,1920,1080,30.0,14.333,430,1.778,unique_videos
+others123_video_12_clip_786.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_12_clip_791.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_12_clip_943.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_12_clip_976.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_14_clip_108.mp4,1920,1080,30.0,7.8,234,1.778,unique_videos
+others123_video_14_clip_1171.mp4,1920,1080,30.0,10.1,303,1.778,unique_videos
+others123_video_14_clip_1205.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_14_clip_380.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_14_clip_543.mp4,1920,1080,30.0,6.467,194,1.778,unique_videos
+others123_video_14_clip_570.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_14_clip_732.mp4,1920,1080,30.0,15.533,466,1.778,unique_videos
+others123_video_14_clip_774.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_14_clip_833.mp4,1920,1080,30.0,16.433,493,1.778,unique_videos
+others123_video_14_clip_921.mp4,1920,1080,30.0,4.833,145,1.778,unique_videos
+others123_video_14_clip_932.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_14_clip_940.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_14_clip_960.mp4,1920,1080,30.0,15.367,461,1.778,unique_videos
+others123_video_15_clip_015.mp4,1920,1080,23.98,14.056,337,1.778,unique_videos
+others123_video_16_clip_062.mp4,1920,1080,30.0,11.333,340,1.778,unique_videos
+others123_video_16_clip_102.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_16_clip_246.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_16_clip_255.mp4,1920,1080,30.0,12.833,385,1.778,unique_videos
+others123_video_16_clip_271.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_16_clip_454.mp4,1920,1080,30.0,3.467,104,1.778,unique_videos
+others123_video_16_clip_506.mp4,1920,1080,30.0,12.467,374,1.778,unique_videos
+others123_video_16_clip_661.mp4,1920,1080,30.0,12.1,363,1.778,unique_videos
+others123_video_16_clip_703.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_16_clip_920.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_16_clip_967.mp4,1920,1080,30.0,10.733,322,1.778,unique_videos
+others123_video_16_clip_998.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_17_clip_178.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_17_clip_287.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_17_clip_314.mp4,1920,1080,30.0,5.3,159,1.778,unique_videos
+others123_video_17_clip_380.mp4,1920,1080,30.0,16.267,488,1.778,unique_videos
+others123_video_17_clip_529.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_17_clip_700.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_17_clip_765.mp4,1920,1080,30.0,13.8,414,1.778,unique_videos
+others123_video_17_clip_767.mp4,1920,1080,30.0,13.6,408,1.778,unique_videos
+others123_video_17_clip_838.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_17_clip_863.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_17_clip_868.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_17_clip_893.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_17_clip_907.mp4,1920,1080,30.0,10.4,312,1.778,unique_videos
+others123_video_18_clip_023.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_18_clip_726.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_18_clip_766.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_18_clip_779.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_18_clip_873.mp4,1920,1080,30.0,13.233,397,1.778,unique_videos
+others123_video_18_clip_894.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_18_clip_961.mp4,1920,1080,30.0,13.2,396,1.778,unique_videos
+others123_video_19_clip_231.mp4,1920,1080,30.0,15.367,461,1.778,unique_videos
+others123_video_19_clip_278.mp4,1920,1080,30.0,13.4,402,1.778,unique_videos
+others123_video_19_clip_423.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_19_clip_523.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_19_clip_529.mp4,1920,1080,30.0,13.333,400,1.778,unique_videos
+others123_video_19_clip_651.mp4,1920,1080,30.0,6.433,193,1.778,unique_videos
+others123_video_19_clip_808.mp4,1920,1080,30.0,11.4,342,1.778,unique_videos
+others123_video_19_clip_877.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_19_clip_921.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_1_clip_017.mp4,1920,1080,30.0,6.567,197,1.778,unique_videos
+others123_video_1_clip_150.mp4,1920,1080,30.0,11.167,335,1.778,unique_videos
+others123_video_20_clip_026.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_20_clip_171.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_20_clip_327.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_20_clip_330.mp4,1920,1080,30.0,6.667,200,1.778,unique_videos
+others123_video_20_clip_426.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_20_clip_498.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_20_clip_525.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_20_clip_541.mp4,1920,1080,30.0,7.3,219,1.778,unique_videos
+others123_video_20_clip_576.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_20_clip_600.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_20_clip_751.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_20_clip_757.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_21_clip_012.mp4,1920,1080,30.0,6.0,180,1.778,unique_videos
+others123_video_21_clip_024.mp4,1920,1080,30.0,4.733,142,1.778,unique_videos
+others123_video_21_clip_070.mp4,1920,1080,30.0,14.067,422,1.778,unique_videos
+others123_video_21_clip_145.mp4,1920,1080,30.0,3.533,106,1.778,unique_videos
+others123_video_21_clip_188.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_21_clip_273.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_21_clip_320.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_22_clip_055.mp4,1920,1080,50.0,12.04,602,1.778,unique_videos
+others123_video_22_clip_083.mp4,1920,1080,50.0,10.24,512,1.778,unique_videos
+others123_video_23_clip_1075.mp4,1920,1080,30.0,9.333,280,1.778,unique_videos
+others123_video_23_clip_125.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_126.mp4,1920,1080,30.0,13.7,411,1.778,unique_videos
+others123_video_23_clip_1308.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_1313.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_1407.mp4,1920,1080,30.0,11.0,330,1.778,unique_videos
+others123_video_23_clip_1676.mp4,1920,1080,30.0,9.633,289,1.778,unique_videos
+others123_video_23_clip_2029.mp4,1920,1080,30.0,13.833,415,1.778,unique_videos
+others123_video_23_clip_2096.mp4,1920,1080,30.0,9.767,293,1.778,unique_videos
+others123_video_23_clip_2155.mp4,1920,1080,30.0,5.367,161,1.778,unique_videos
+others123_video_23_clip_2218.mp4,1920,1080,30.0,13.9,417,1.778,unique_videos
+others123_video_23_clip_2269.mp4,1920,1080,30.0,8.1,243,1.778,unique_videos
+others123_video_23_clip_2280.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_23_clip_2314.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_23_clip_2343.mp4,1920,1080,30.0,7.6,228,1.778,unique_videos
+others123_video_23_clip_2385.mp4,1920,1080,30.0,8.233,247,1.778,unique_videos
+others123_video_23_clip_2625.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_2734.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_373.mp4,1920,1080,30.0,9.0,270,1.778,unique_videos
+others123_video_23_clip_577.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_590.mp4,1920,1080,30.0,14.7,441,1.778,unique_videos
+others123_video_23_clip_619.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_653.mp4,1920,1080,30.0,12.3,369,1.778,unique_videos
+others123_video_23_clip_676.mp4,1920,1080,30.0,9.033,271,1.778,unique_videos
+others123_video_23_clip_709.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_772.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_23_clip_891.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_24_clip_091.mp4,1920,1080,50.0,7.26,363,1.778,unique_videos
+others123_video_25_clip_277.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_25_clip_502.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_25_clip_642.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_26_clip_043.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_26_clip_058.mp4,1920,1080,30.0,7.733,232,1.778,unique_videos
+others123_video_26_clip_1067.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_26_clip_144.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_26_clip_354.mp4,1920,1080,30.0,5.7,171,1.778,unique_videos
+others123_video_26_clip_441.mp4,1920,1080,30.0,13.467,404,1.778,unique_videos
+others123_video_26_clip_553.mp4,1920,1080,30.0,9.333,280,1.778,unique_videos
+others123_video_26_clip_667.mp4,1920,1080,30.0,11.033,331,1.778,unique_videos
+others123_video_26_clip_710.mp4,1920,1080,30.0,10.4,312,1.778,unique_videos
+others123_video_26_clip_721.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_26_clip_856.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_26_clip_901.mp4,1920,1080,30.0,10.933,328,1.778,unique_videos
+others123_video_26_clip_927.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_26_clip_966.mp4,1920,1080,30.0,5.467,164,1.778,unique_videos
+others123_video_26_clip_976.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_28_clip_111.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_28_clip_262.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_28_clip_568.mp4,1920,1080,30.0,10.2,306,1.778,unique_videos
+others123_video_28_clip_762.mp4,1920,1080,30.0,15.867,476,1.778,unique_videos
+others123_video_28_clip_880.mp4,1920,1080,30.0,9.6,288,1.778,unique_videos
+others123_video_29_clip_015.mp4,1920,1080,30.0,7.867,236,1.778,unique_videos
+others123_video_29_clip_016.mp4,1920,1080,30.0,6.533,196,1.778,unique_videos
+others123_video_29_clip_429.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_29_clip_511.mp4,1920,1080,30.0,16.433,493,1.778,unique_videos
+others123_video_29_clip_713.mp4,1920,1080,30.0,8.033,241,1.778,unique_videos
+others123_video_29_clip_990.mp4,1920,1080,30.0,15.133,454,1.778,unique_videos
+others123_video_30_clip_088.mp4,1920,1080,50.0,9.36,468,1.778,unique_videos
+others123_video_30_clip_108.mp4,1920,1080,50.0,9.54,477,1.778,unique_videos
+others123_video_31_clip_084.mp4,1920,1080,30.0,8.533,256,1.778,unique_videos
+others123_video_31_clip_1125.mp4,1920,1080,30.0,9.533,286,1.778,unique_videos
+others123_video_31_clip_1172.mp4,1920,1080,30.0,9.167,275,1.778,unique_videos
+others123_video_31_clip_129.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_31_clip_1320.mp4,1920,1080,30.0,9.467,284,1.778,unique_videos
+others123_video_31_clip_134.mp4,1920,1080,30.0,7.033,211,1.778,unique_videos
+others123_video_31_clip_185.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_31_clip_271.mp4,1920,1080,30.0,6.4,192,1.778,unique_videos
+others123_video_31_clip_377.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_31_clip_420.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_31_clip_449.mp4,1920,1080,30.0,9.367,281,1.778,unique_videos
+others123_video_31_clip_533.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_31_clip_539.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_31_clip_560.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_31_clip_608.mp4,1920,1080,30.0,3.767,113,1.778,unique_videos
+others123_video_31_clip_683.mp4,1920,1080,30.0,8.8,264,1.778,unique_videos
+others123_video_31_clip_773.mp4,1920,1080,30.0,7.333,220,1.778,unique_videos
+others123_video_31_clip_795.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_31_clip_886.mp4,1920,1080,30.0,11.433,343,1.778,unique_videos
+others123_video_31_clip_928.mp4,1920,1080,30.0,14.8,444,1.778,unique_videos
+others123_video_32_clip_016.mp4,1920,1080,30.0,9.733,292,1.778,unique_videos
+others123_video_32_clip_086.mp4,1920,1080,30.0,5.8,174,1.778,unique_videos
+others123_video_32_clip_091.mp4,1920,1080,30.0,13.033,391,1.778,unique_videos
+others123_video_32_clip_1001.mp4,1920,1080,30.0,6.133,184,1.778,unique_videos
+others123_video_32_clip_1072.mp4,1920,1080,30.0,12.7,381,1.778,unique_videos
+others123_video_32_clip_1079.mp4,1920,1080,30.0,4.9,147,1.778,unique_videos
+others123_video_32_clip_118.mp4,1920,1080,30.0,12.333,370,1.778,unique_videos
+others123_video_32_clip_1300.mp4,1920,1080,30.0,10.133,304,1.778,unique_videos
+others123_video_32_clip_207.mp4,1920,1080,30.0,11.4,342,1.778,unique_videos
+others123_video_32_clip_290.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_32_clip_311.mp4,1920,1080,30.0,9.8,294,1.778,unique_videos
+others123_video_32_clip_489.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_32_clip_618.mp4,1920,1080,30.0,12.667,380,1.778,unique_videos
+others123_video_32_clip_655.mp4,1920,1080,30.0,11.2,336,1.778,unique_videos
+others123_video_32_clip_817.mp4,1920,1080,30.0,9.167,275,1.778,unique_videos
+others123_video_33_clip_071.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_1006.mp4,1920,1080,30.0,9.467,284,1.778,unique_videos
+others123_video_33_clip_1040.mp4,1920,1080,30.0,14.5,435,1.778,unique_videos
+others123_video_33_clip_1053.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_1056.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_1124.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_1386.mp4,1920,1080,30.0,9.633,289,1.778,unique_videos
+others123_video_33_clip_1394.mp4,1920,1080,30.0,10.233,307,1.778,unique_videos
+others123_video_33_clip_1398.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_150.mp4,1920,1080,30.0,4.267,128,1.778,unique_videos
+others123_video_33_clip_267.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_307.mp4,1920,1080,30.0,16.133,484,1.778,unique_videos
+others123_video_33_clip_401.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_462.mp4,1920,1080,30.0,12.767,383,1.778,unique_videos
+others123_video_33_clip_499.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_513.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_522.mp4,1920,1080,30.0,10.167,305,1.778,unique_videos
+others123_video_33_clip_544.mp4,1920,1080,30.0,9.633,289,1.778,unique_videos
+others123_video_33_clip_567.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_637.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_33_clip_667.mp4,1920,1080,30.0,6.2,186,1.778,unique_videos
+others123_video_33_clip_681.mp4,1920,1080,30.0,11.833,355,1.778,unique_videos
+others123_video_33_clip_990.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_35_clip_050.mp4,1920,1080,50.0,9.46,473,1.778,unique_videos
+others123_video_3_clip_008.mp4,1920,1080,30.0,15.1,453,1.778,unique_videos
+others123_video_3_clip_020.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_3_clip_063.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_3_clip_243.mp4,1920,1080,30.0,11.133,334,1.778,unique_videos
+others123_video_3_clip_285.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_3_clip_306.mp4,1920,1080,30.0,12.167,365,1.778,unique_videos
+others123_video_3_clip_412.mp4,1920,1080,30.0,13.2,396,1.778,unique_videos
+others123_video_3_clip_450.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_3_clip_583.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_3_clip_591.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_3_clip_669.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_3_clip_881.mp4,1920,1080,30.0,6.0,180,1.778,unique_videos
+others123_video_3_clip_907.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_3_clip_926.mp4,1920,1080,30.0,7.6,228,1.778,unique_videos
+others123_video_5_clip_054.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+others123_video_6_clip_018.mp4,1920,1080,29.97,11.812,354,1.778,unique_videos
+others123_video_7_clip_084.mp4,1920,1080,30.0,12.1,363,1.778,unique_videos
+others123_video_7_clip_1165.mp4,1920,1080,30.0,12.433,373,1.778,unique_videos
+others123_video_7_clip_118.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_7_clip_1379.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_7_clip_273.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_7_clip_289.mp4,1920,1080,30.0,13.167,395,1.778,unique_videos
+others123_video_7_clip_628.mp4,1920,1080,30.0,5.8,174,1.778,unique_videos
+others123_video_7_clip_649.mp4,1920,1080,30.0,10.6,318,1.778,unique_videos
+others123_video_7_clip_695.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_7_clip_738.mp4,1920,1080,30.0,13.1,393,1.778,unique_videos
+others123_video_7_clip_778.mp4,1920,1080,30.0,14.033,421,1.778,unique_videos
+others123_video_7_clip_813.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others123_video_7_clip_857.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_7_clip_867.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_8_clip_1136.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_8_clip_116.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_8_clip_215.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_8_clip_263.mp4,1920,1080,30.0,14.4,432,1.778,unique_videos
+others123_video_8_clip_336.mp4,1920,1080,30.0,12.633,379,1.778,unique_videos
+others123_video_8_clip_357.mp4,1920,1080,30.0,14.5,435,1.778,unique_videos
+others123_video_8_clip_562.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_8_clip_579.mp4,1920,1080,30.0,10.6,318,1.778,unique_videos
+others123_video_8_clip_600.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_8_clip_829.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_8_clip_864.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others123_video_9_clip_013.mp4,1920,1080,23.98,10.427,250,1.778,unique_videos
+others_video_10_clip_040.mp4,1920,1080,25.0,4.48,112,1.778,unique_videos
+others_video_11_clip_067.mp4,1920,1080,25.0,8.64,216,1.778,unique_videos
+others_video_13_clip_006.mp4,1920,1080,25.0,11.88,297,1.778,unique_videos
+others_video_13_clip_014.mp4,1920,1080,25.0,10.76,269,1.778,unique_videos
+others_video_13_clip_017.mp4,1920,1080,25.0,13.04,326,1.778,unique_videos
+others_video_13_clip_067.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+others_video_15_clip_018.mp4,1920,1080,25.0,12.0,300,1.778,unique_videos
+others_video_17_clip_008.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+others_video_17_clip_011.mp4,1920,1080,25.0,8.8,220,1.778,unique_videos
+others_video_18_clip_073.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+others_video_20_clip_085.mp4,1920,1080,25.0,5.32,133,1.778,unique_videos
+others_video_51_clip_000.mp4,1920,1080,29.97,14.448,433,1.778,unique_videos
+others_video_8_clip_034.mp4,1920,1080,25.0,8.36,209,1.778,unique_videos
+others_video_94_clip_031.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others_video_94_clip_1095.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others_video_94_clip_1394.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others_video_94_clip_1438.mp4,1920,1080,30.0,16.0,480,1.778,unique_videos
+others_video_94_clip_1565.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others_video_94_clip_240.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others_video_94_clip_412.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others_video_94_clip_439.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others_video_94_clip_664.mp4,1920,1080,30.0,8.667,260,1.778,unique_videos
+others_video_94_clip_710.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others_video_94_clip_746.mp4,1920,1080,30.0,11.4,342,1.778,unique_videos
+others_video_94_clip_855.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+others_video_94_clip_907.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others_video_94_clip_915.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+others_video_94_clip_952.mp4,1920,1080,30.0,6.6,198,1.778,unique_videos
+others_video_94_clip_973.mp4,1920,1080,30.0,13.7,411,1.778,unique_videos
+others_video_9_clip_038.mp4,1920,1080,25.0,10.0,250,1.778,unique_videos
+sherpa (249).mp4,1920,1080,29.97,5.005,150,1.778,unique_videos
+sherpa (278).mp4,640,480,29.97,5.005,150,1.333,unique_videos
+sherpa (313).mp4,842,480,30.0,5.0,150,1.754,unique_videos
+sherpa (376).mp4,1920,1080,29.97,5.005,150,1.778,unique_videos
+sherpa (47).mp4,720,480,30.0,5.0,150,1.5,unique_videos
+sherpa (517).mp4,1920,1080,25.0,5.0,125,1.778,unique_videos
+sherpa (92).mp4,1280,720,30.0,5.0,150,1.778,unique_videos
+teej (472).mp4,480,360,20.0,5.0,100,1.333,unique_videos
+teej (700).mp4,2560,1144,25.0,5.0,125,2.238,unique_videos
+teej (8).mp4,2560,1440,30.0,5.0,150,1.778,unique_videos
+video_10_clip_107.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_10_clip_131.mp4,1920,1080,30.0,14.633,439,1.778,unique_videos
+video_10_clip_215.mp4,1920,1080,30.0,16.5,495,1.778,unique_videos
+video_10_clip_438.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_10_clip_581.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+video_10_clip_719.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_115_clip_178.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+video_115_clip_196.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+video_116_clip_081.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+video_116_clip_193.mp4,1920,1080,29.97,16.683,500,1.778,unique_videos
+video_116_clip_374.mp4,1920,1080,29.97,8.342,250,1.778,unique_videos
+video_118_clip_013.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_1311.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_132.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_1335.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+video_118_clip_1571.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_1665.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+video_118_clip_483.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_540.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_568.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_654.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_740.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_118_clip_915.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+video_118_clip_922.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_119_clip_129.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+video_119_clip_346.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_119_clip_530.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_119_clip_570.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_11_clip_013.mp4,3840,2160,24.0,7.458,179,1.778,unique_videos
+video_120_clip_127.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_120_clip_209.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_120_clip_384.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+video_120_clip_396.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_120_clip_446.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_120_clip_732.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_120_clip_781.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_120_clip_950.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_123_clip_057.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_123_clip_1222.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_123_clip_1228.mp4,1920,1080,60.0,9.1,546,1.778,unique_videos
+video_123_clip_1244.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_123_clip_297.mp4,1920,1080,60.0,8.583,515,1.778,unique_videos
+video_123_clip_345.mp4,1920,1080,60.0,9.567,574,1.778,unique_videos
+video_123_clip_437.mp4,1920,1080,60.0,7.45,447,1.778,unique_videos
+video_123_clip_494.mp4,1920,1080,60.0,10.85,651,1.778,unique_videos
+video_123_clip_698.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_123_clip_713.mp4,1920,1080,60.0,10.333,620,1.778,unique_videos
+video_123_clip_787.mp4,1920,1080,60.0,10.633,638,1.778,unique_videos
+video_123_clip_846.mp4,1920,1080,60.0,11.567,694,1.778,unique_videos
+video_123_clip_897.mp4,1920,1080,60.0,9.9,594,1.778,unique_videos
+video_123_clip_959.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_123_clip_969.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_123_clip_984.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_124_clip_056.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_124_clip_1000.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+video_124_clip_217.mp4,1920,1080,60.0,13.183,791,1.778,unique_videos
+video_124_clip_231.mp4,1920,1080,60.0,11.467,688,1.778,unique_videos
+video_124_clip_273.mp4,1920,1080,60.0,10.367,622,1.778,unique_videos
+video_124_clip_298.mp4,1920,1080,60.0,9.85,591,1.778,unique_videos
+video_124_clip_437.mp4,1920,1080,60.0,11.55,693,1.778,unique_videos
+video_124_clip_573.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_124_clip_801.mp4,1920,1080,60.0,10.833,650,1.778,unique_videos
+video_124_clip_849.mp4,1920,1080,60.0,10.783,647,1.778,unique_videos
+video_124_clip_893.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+video_124_clip_910.mp4,1920,1080,60.0,10.25,615,1.778,unique_videos
+video_124_clip_928.mp4,1920,1080,60.0,9.633,578,1.778,unique_videos
+video_125_clip_016.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_125_clip_049.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_125_clip_133.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_125_clip_156.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_125_clip_216.mp4,1920,1080,60.0,9.667,580,1.778,unique_videos
+video_125_clip_439.mp4,1920,1080,60.0,9.267,556,1.778,unique_videos
+video_125_clip_490.mp4,1920,1080,60.0,7.567,454,1.778,unique_videos
+video_125_clip_507.mp4,1920,1080,60.0,8.483,509,1.778,unique_videos
+video_125_clip_541.mp4,1920,1080,60.0,9.25,555,1.778,unique_videos
+video_125_clip_645.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+video_125_clip_767.mp4,1920,1080,60.0,9.717,583,1.778,unique_videos
+video_125_clip_936.mp4,1920,1080,60.0,10.683,641,1.778,unique_videos
+video_125_clip_980.mp4,1920,1080,60.0,10.667,640,1.778,unique_videos
+video_126_clip_209.mp4,1920,1080,30.0,8.467,254,1.778,unique_videos
+video_126_clip_220.mp4,1920,1080,30.0,10.633,319,1.778,unique_videos
+video_126_clip_250.mp4,1920,1080,30.0,14.167,425,1.778,unique_videos
+video_126_clip_253.mp4,1920,1080,30.0,6.233,187,1.778,unique_videos
+video_126_clip_387.mp4,1920,1080,30.0,13.833,415,1.778,unique_videos
+video_126_clip_476.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_126_clip_511.mp4,1920,1080,30.0,13.3,399,1.778,unique_videos
+video_127_clip_081.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_127_clip_085.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+video_127_clip_147.mp4,1920,1080,60.0,7.417,445,1.778,unique_videos
+video_127_clip_198.mp4,1920,1080,60.0,10.433,626,1.778,unique_videos
+video_127_clip_424.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_127_clip_453.mp4,1920,1080,60.0,8.267,496,1.778,unique_videos
+video_127_clip_460.mp4,1920,1080,60.0,9.367,562,1.778,unique_videos
+video_127_clip_588.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+video_127_clip_601.mp4,1920,1080,60.0,11.6,696,1.778,unique_videos
+video_128_clip_104.mp4,1920,1080,60.0,7.167,430,1.778,unique_videos
+video_128_clip_224.mp4,1920,1080,60.0,12.5,750,1.778,unique_videos
+video_128_clip_236.mp4,1920,1080,60.0,12.483,749,1.778,unique_videos
+video_128_clip_518.mp4,1920,1080,60.0,4.017,241,1.778,unique_videos
+video_129_clip_033.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_129_clip_470.mp4,1920,1080,60.0,12.35,741,1.778,unique_videos
+video_129_clip_519.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_129_clip_554.mp4,1920,1080,60.0,8.333,500,1.778,unique_videos
+video_129_clip_595.mp4,1920,1080,60.0,9.167,550,1.778,unique_videos
+video_129_clip_615.mp4,1920,1080,60.0,6.583,395,1.778,unique_videos
+video_129_clip_620.mp4,1920,1080,60.0,7.933,476,1.778,unique_videos
+video_129_clip_653.mp4,1920,1080,60.0,8.383,503,1.778,unique_videos
+video_12_clip_168.mp4,1920,1080,30.0,14.0,420,1.778,unique_videos
+video_12_clip_176.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_130_clip_155.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_130_clip_221.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_130_clip_432.mp4,1920,1080,30.0,11.3,339,1.778,unique_videos
+video_130_clip_488.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+video_130_clip_654.mp4,1920,1080,30.0,12.2,366,1.778,unique_videos
+video_130_clip_757.mp4,1920,1080,30.0,16.667,500,1.778,unique_videos
+video_130_clip_830.mp4,1920,1080,30.0,4.5,135,1.778,unique_videos
+video_130_clip_928.mp4,1920,1080,30.0,9.567,287,1.778,unique_videos
+video_15_part_057.mp4,3840,1670,25.0,12.52,313,2.299,unique_videos
+video_16_clip_046.mp4,3840,1700,25.0,11.44,286,2.259,unique_videos
+video_1_clip_1069.mp4,1920,1080,30.0,9.667,290,1.778,unique_videos
+video_1_clip_1230.mp4,1920,1080,30.0,13.433,403,1.778,unique_videos
+video_1_clip_1414.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_1_clip_392.mp4,1920,1080,30.0,3.767,113,1.778,unique_videos
+video_1_clip_450.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_1_clip_668.mp4,1920,1080,30.0,12.833,385,1.778,unique_videos
+video_1_clip_773.mp4,1920,1080,30.0,7.367,221,1.778,unique_videos
+video_1_clip_886.mp4,1920,1080,30.0,13.5,405,1.778,unique_videos
+video_1_clip_947.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_1_clip_998.mp4,1920,1080,30.0,5.867,176,1.778,unique_videos
+video_21_clip_151.mp4,3840,2160,30.0,13.633,409,1.778,unique_videos
+video_21_clip_163.mp4,3840,2160,30.0,8.333,250,1.778,unique_videos
+video_23_clip_243.mp4,3840,2160,29.97,8.342,250,1.778,unique_videos
+video_23_clip_347.mp4,3840,2160,29.97,8.342,250,1.778,unique_videos
+video_24_part_024.mp4,3840,2000,25.0,12.04,301,1.92,unique_videos
+video_26_clip_034.mp4,3840,1594,25.0,10.96,274,2.409,unique_videos
+video_27_clip_010.mp4,3840,1594,25.0,4.32,108,2.409,unique_videos
+video_28_clip_026.mp4,3840,2160,25.0,14.04,351,1.778,unique_videos
+video_29_clip_176.mp4,3840,2160,29.97,4.838,145,1.778,unique_videos
+video_29_clip_232.mp4,3840,2160,29.97,9.776,293,1.778,unique_videos
+video_29_clip_285.mp4,3840,2160,29.97,10.377,311,1.778,unique_videos
+video_2_clip_207.mp4,1920,1080,30.0,8.333,250,1.778,unique_videos
+video_2_clip_361.mp4,1920,1080,30.0,11.633,349,1.778,unique_videos
+video_2_clip_369.mp4,1920,1080,30.0,15.667,470,1.778,unique_videos
+video_31_clip_087.mp4,3840,2160,25.0,8.6,215,1.778,unique_videos
+video_31_clip_133.mp4,3840,2160,25.0,8.52,213,1.778,unique_videos
+video_31_clip_169.mp4,3840,2160,25.0,10.0,250,1.778,unique_videos
+video_33_part_012.mp4,3840,1620,24.0,8.792,211,2.37,unique_videos
+video_41_clip_041.mp4,3840,2160,24.0,10.417,250,1.778,unique_videos
+video_41_clip_068.mp4,3840,2160,24.0,10.417,250,1.778,unique_videos
+video_41_clip_155.mp4,3840,2160,24.0,4.583,110,1.778,unique_videos
+video_41_clip_189.mp4,3840,2160,24.0,10.417,250,1.778,unique_videos
+video_41_clip_200.mp4,3840,2160,24.0,2.792,67,1.778,unique_videos
+video_41_clip_241.mp4,3840,2160,24.0,10.417,250,1.778,unique_videos
+video_41_clip_273.mp4,3840,2160,24.0,10.417,250,1.778,unique_videos
+video_41_clip_281.mp4,3840,2160,24.0,9.667,232,1.778,unique_videos
+video_42_clip_035.mp4,1920,1080,24.0,6.875,165,1.778,unique_videos
+video_42_clip_082.mp4,1920,1080,24.0,8.458,203,1.778,unique_videos
+video_42_clip_092.mp4,1920,1080,24.0,16.75,402,1.778,unique_videos
+video_5_clip_008.mp4,3840,1608,24.0,14.75,354,2.388,unique_videos
+video_8_clip_001.mp4,3840,2160,24.0,2.542,61,1.778,unique_videos
+video_8_clip_012.mp4,3840,2160,24.0,11.792,283,1.778,unique_videos
+video_9_clip_007.mp4,1920,1080,25.0,4.96,124,1.778,unique_videos
