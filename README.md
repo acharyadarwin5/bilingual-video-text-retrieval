@@ -7,8 +7,7 @@ Official repository for the paper **“Semantic Video Retrieval in Nepali Langua
 **Darwin Acharya, Shivram Saud, Sundeep Dawadi, Sunil Regmi**
 Department of Artificial Intelligence, Kathmandu University, Nepal
 
-[Demo](https://huggingface.co/spaces/darwinacharya/himaal-vrs) · [Videos and annotations](https://huggingface.co/datasets/darwinacharya/himaal-vrs-videos) · [Code](https://github.com/shivramsaud/bilingual-video-text-retrieval)
-
+[Demo](https://huggingface.co/spaces/darwinacharya/himaal-vrs) · [Videos and annotations](https://huggingface.co/datasets/darwinacharya/himaal-vrs-videos)
 ## Highlights
 
 - A Nepali-domain video corpus of **17,118 clips**, of which **750** are annotated with English captions and their Nepali translations.
